@@ -4,7 +4,11 @@ Collection of whitepapers and research syntheses.
 
 ## The Pursuit Continuum
 
-**The Pursuit Continuum: Dopaminergic Desire, Idealization, and Pair-Bonding Mismatch Across Human Evolutionary Time**
+**Primary title:**  
+The Pursuit Continuum: Dopaminergic Desire, Idealization, and Pair-Bonding Mismatch Across Human Evolutionary Time
+
+**Alternative title (for broader audience appeal):**  
+Wanting, Securing, Adapting: Evolutionary Continuity and the Practical Limits of Lifelong Marriage in High-Choice Environments
 
 Co-authored with 👀🔥 mg  
 December 2026
